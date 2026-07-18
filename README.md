@@ -1,5 +1,8 @@
 # Nord theme for Qt Creator
 
+[![Build plugin](https://github.com/Palm1r/nord-qtcreator/actions/workflows/build_cmake.yml/badge.svg)](https://github.com/Palm1r/nord-qtcreator/actions/workflows/build_cmake.yml)
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Palm1r/nord-qtcreator/total?color=41%2C173%2C71&label=downloads)
+
 An arctic, north-bluish theme and editor color scheme for [Qt Creator](https://www.qt.io/product/development-tools),
 built on the [Nord](https://www.nordtheme.com) color palette.
 
