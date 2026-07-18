@@ -1,0 +1,15 @@
+{
+    "Id" : "nordqtcreator",
+    "Name" : "Nord Theme",
+    "Version" : "0.1.0",
+    "CompatVersion" : "${IDE_VERSION_COMPAT}",
+    "Vendor" : "Petr Mironychev",
+    "VendorId" : "petrmironychev",
+    "Copyright" : "(C) Petr Mironychev, Nord palette (C) 2016-present Sven Greb, ${IDE_COPYRIGHT}",
+    "License" : "MIT",
+    "Category" : "Themes",
+    "Description" : "Nord theme and editor color scheme for Qt Creator, based on the arctic Nord palette (https://www.nordtheme.com).",
+    "Url" : "https://github.com/Palm1r/nord-qtcreator",
+    "DocumentationUrl" : "https://github.com/Palm1r/nord-qtcreator#readme",
+    ${IDE_PLUGIN_DEPENDENCIES}
+}

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Nord Light color scheme for the Qt Creator text editor.
+  Copyright (C) 2026 Petr Mironychev, SPDX-License-Identifier: MIT
+  Palette: https://www.nordtheme.com (MIT, (C) Sven Greb)
+  Bright-ambiance interpretation of the Nord port conventions: Snow Storm
+  backgrounds, Polar Night text, Frost/Aurora accents darkened to stay
+  readable on light backgrounds.
+-->
+<style-scheme version="1.0" name="Nord Light">
+  <style name="Text" foreground="#2e3440" background="#eceff4"/>
+  <style name="Link" foreground="#5e81ac" underlineStyle="SingleUnderline"/>
+  <style name="Selection" background="#d8dee9"/>
+  <style name="LineNumber" foreground="#9ca4b4"/>
+  <style name="SearchResult" background="#d8dee9"/>
+  <style name="SearchResultAlt1" foreground="#397f93" background="#e5e9f0"/>
+  <style name="SearchResultAlt2" foreground="#ae4751" background="#e5e9f0"/>
+  <style name="SearchResultContainingFunction" background="#d8dee9"/>
+  <style name="SearchScope" background="#e5e9f0"/>
+  <style name="Parentheses" foreground="#397f93" background="#d8dee9"/>
+  <style name="ParenthesesMismatch" foreground="#eceff4" background="#bf616a"/>
+  <style name="AutoComplete" background="#d8dee9"/>
+  <style name="CurrentLine" background="#e5e9f0"/>
+  <style name="CurrentLineNumber" foreground="#2e3440"/>
+  <style name="Occurrences" background="#d8dee9"/>
+  <style name="Occurrences.Unused" underlineColor="#9e792e" underlineStyle="DashUnderline"/>
+  <style name="Occurrences.Rename" foreground="#eceff4" background="#bf616a"/>
+  <style name="Number" foreground="#83547a"/>
+  <style name="String" foreground="#5f7e44"/>
+  <style name="Type" foreground="#447e7d"/>
+  <style name="Namespace" foreground="#447e7d"/>
+  <style name="Concept" foreground="#447e7d"/>
+  <style name="Local" foreground="#2e3440"/>
+  <style name="Parameter" foreground="#2e3440"/>
+  <style name="Global" foreground="#4a7096"/>
+  <style name="Field"/>
+  <style name="Static" foreground="#83547a"/>
+  <style name="VirtualMethod"/>
+  <style name="Function" foreground="#397f93"/>
+  <style name="FunctionDefinition" foreground="#397f93"/>
+  <style name="Macro" foreground="#5376a2"/>
+  <style name="Keyword" foreground="#5376a2"/>
+  <style name="Attribute" foreground="#ac5439"/>
+  <style name="PrimitiveType" foreground="#5376a2"/>
+  <style name="Punctuation"/>
+  <style name="Operator" foreground="#5376a2"/>
+  <style name="Overloaded Operator"/>
+  <style name="Preprocessor" foreground="#42628a"/>
+  <style name="Label" foreground="#447e7d"/>
+  <style name="Comment" foreground="#768093"/>
+  <style name="Doxygen.Comment" foreground="#636c7e"/>
+  <style name="Doxygen.Tag" foreground="#447e7d"/>
+  <style name="VisualWhitespace" foreground="#d8dee9"/>
+  <style name="QmlLocalId" foreground="#397f93"/>
+  <style name="QmlExternalId" foreground="#42628a"/>
+  <style name="QmlTypeId" foreground="#447e7d"/>
+  <style name="QmlRootObjectProperty"/>
+  <style name="QmlScopeObjectProperty"/>
+  <style name="QmlExternalObjectProperty" foreground="#42628a"/>
+  <style name="JsScopeVar" foreground="#2e3440"/>
+  <style name="JsImportVar" foreground="#42628a"/>
+  <style name="JsGlobalVar" foreground="#42628a"/>
+  <style name="QmlStateName" foreground="#9e792e"/>
+  <style name="Binding" foreground="#ac5439"/>
+  <style name="DisabledCode" foreground="#768093"/>
+  <style name="AddedLine" foreground="#5f7e44"/>
+  <style name="RemovedLine" foreground="#ae4751"/>
+  <style name="DiffFile" foreground="#397f93"/>
+  <style name="DiffLocation" foreground="#9e792e"/>
+  <style name="DiffFileLine" foreground="#2e3440" background="#ebcb8b"/>
+  <style name="DiffContextLine" foreground="#2e3440" background="#d8dee9"/>
+  <style name="DiffSourceLine" background="#f0d8dc"/>
+  <style name="DiffSourceChar" foreground="#2e3440" background="#e3b6bc"/>
+  <style name="DiffDestLine" background="#dde8d2"/>
+  <style name="DiffDestChar" foreground="#2e3440" background="#c3d6ae"/>
+  <style name="LogChangeLine" foreground="#ae4751"/>
+  <style name="LogAuthorName" foreground="#397f93"/>
+  <style name="LogCommitDate" foreground="#5f7e44"/>
+  <style name="LogCommitHash" foreground="#83547a"/>
+  <style name="LogCommitSubject" foreground="#2e3440"/>
+  <style name="LogDecoration" foreground="#9e792e"/>
+  <style name="Info" underlineColor="#5e81ac" underlineStyle="DashUnderline"/>
+  <style name="InfoContext" underlineColor="#5e81ac" underlineStyle="DotLine"/>
+  <style name="Warning" underlineColor="#9e792e" underlineStyle="SingleUnderline"/>
+  <style name="WarningContext" underlineColor="#9e792e" underlineStyle="DotLine"/>
+  <style name="Error" underlineColor="#bf616a" underlineStyle="SingleUnderline"/>
+  <style name="ErrorContext" underlineColor="#bf616a" underlineStyle="DotLine"/>
+  <style name="Declaration"/>
+  <style name="OutputArgument"/>
+</style-scheme>
