@@ -10,8 +10,7 @@ The plugin installs four UI themes and two editor color schemes:
 - **Nord Light** (`nord-light.creatortheme`) — the bright variant: Snow Storm
   backgrounds, Polar Night text, accents darkened for readability.
 - **Nord Fusion** / **Nord Light Fusion** — the same colors rendered with Qt's
-  Fusion widget style; see
-  [the FAQ below](#faq-the-editor-tab-bar-stays-dark) for when to pick them.
+  Fusion widget style;
 - **Nord** (`nord.xml`) and **Nord Light** (`nord-light.xml`) editor color
   schemes — syntax highlighting following the official Nord port conventions:
   keywords in Frost blue, strings in Aurora green, numbers in Aurora purple.
@@ -20,7 +19,12 @@ The plugin installs four UI themes and two editor color schemes:
 The plugin never changes your settings: it only installs the files and leaves
 enabling the theme up to you.
 
-<!-- TODO: screenshot -->
+<img width="100%" alt="Nord theme in Qt Creator" src="https://github.com/user-attachments/assets/306af5f4-fdf4-482c-8ed4-206c12962901" />
+<p align="center">
+  <img width="32.5%" alt="Nord theme in Qt Creator" src="https://github.com/user-attachments/assets/a8e4a317-3e68-492e-9946-3c46dfacb925" />
+  <img width="32.5%" alt="Nord theme in Qt Creator" src="https://github.com/user-attachments/assets/ad10bebc-f41e-43a4-bcdc-66bceff38272" />
+  <img width="32.5%" alt="Nord theme in Qt Creator" src="https://github.com/user-attachments/assets/8cfb3bfb-b806-4094-bcb1-0d13e31cfc03" />
+</p>
 
 ## Installation
 
