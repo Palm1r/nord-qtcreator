@@ -31,12 +31,18 @@ enabling the theme up to you.
 
 ## Installation
 
+The released plugin is built for **Qt Creator 21.x**. A Qt Creator plugin only
+loads in the major version it was built against, so use a release that matches
+your Qt Creator.
+
 ### As a plugin (recommended)
 
 1. Download the archive for your platform from the
    [latest release](https://github.com/Palm1r/nord-qtcreator/releases).
-2. In Qt Creator, go to **Extensions** (or **Help > About Plugins > Install Plugin…**)
-   and install the downloaded archive.
+2. In Qt Creator, open **Preferences > Extensions** (in Qt Creator 20 and
+   earlier: the separate **Extensions** mode), or
+   **Help > About Plugins… > Install Plugin…**, and install the downloaded
+   archive.
 3. Restart Qt Creator, then select the theme (see [Enabling the theme](#enabling-the-theme)).
 
 ### Manually (no plugin needed)
@@ -65,7 +71,8 @@ Create the `themes/` and `styles/` subdirectories if they do not exist yet.
 
 ## Building from source
 
-Requires a Qt Creator development package (or build) and a matching Qt.
+Requires a Qt Creator development package (or build) and a matching Qt —
+currently Qt Creator 21.0.0 with Qt 6.12.x, which is what the CI builds against.
 
 ```sh
 cmake -DCMAKE_PREFIX_PATH=<path_to_qtcreator_dev_package> -B build -S .
